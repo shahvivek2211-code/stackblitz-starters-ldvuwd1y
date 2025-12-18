@@ -1,0 +1,58 @@
+.app-container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 360px;
+}
+
+#orderDate,
+#deliveryAt {
+  width: 100%;
+}
+
+.preview {
+  margin-top: 8px;
+  color: #555;
+}
+
+.error {
+  margin-top: 8px;
+  color: #c0392b;
+}
+
+.btn-primary {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: #6200ee;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Optional: slightly larger input text */
+.e-datetime-wrapper .e-input-group {
+  font-size: 14px;
+}

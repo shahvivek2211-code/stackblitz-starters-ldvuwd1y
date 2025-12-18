@@ -1,0 +1,66 @@
+<div class="app-container">
+  <h1>Syncfusion Angular DateTimePicker</h1>
+  <p>Pick both date and time in a single popup.</p>
+
+  <!-- Template-driven example -->
+  <section class="section">
+    <h2>Template-driven</h2>
+    <div class="field">
+      <label for="orderDate">Order Date & Time</label>
+      <ejs-datetimepicker
+        id="orderDate"
+        [(ngModel)]="orderDate"
+        [format]="'dd-MMM-yyyy hh:mm a'"
+        [step]="15"
+        [showClearButton]="true"
+        [placeholder]="'Select date & time'"
+        [min]="minDate"
+        [max]="maxDate"
+        (change)="onDateTimeChange($event)"
+      ></ejs-datetimepicker>
+    </div>
+
+    <p class="preview">
+      Selected:
+      <strong>
+        {{ orderDate ? (orderDate | date : 'dd-MMM-yyyy, hh:mm a') : '—' }}
+      </strong>
+    </p>
+  </section>
+
+  <hr />
+
+  <!-- Reactive form example -->
+  <section class="section">
+    <h2>Reactive Forms</h2>
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <div class="field">
+        <label for="deliveryAt">Delivery at</label>
+        <ejs-datetimepicker
+          id="deliveryAt"
+          formControlName="deliveryAt"
+          [format]="'yyyy-MM-dd HH:mm'"
+          [step]="30"
+          [min]="minDate"
+          [max]="maxDate"
+          [strictMode]="true"
+          [showClearButton]="true"
+          [placeholder]="'Select date & time'"
+        ></ejs-datetimepicker>
+      </div>
+
+      <div
+        class="error"
+        *ngIf="
+          form.get('deliveryAt')?.invalid && form.get('deliveryAt')?.touched
+        "
+      >
+        Please pick a valid date & time.
+      </div>
+
+      <button type="submit" [disabled]="form.invalid" class="btn-primary">
+        Submit
+      </button>
+    </form>
+  </section>
+</div>

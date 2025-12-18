@@ -1,0 +1,15 @@
+
+/* Import Syncfusion Material theme (combines styles for ej2 components) */
+@import '@syncfusion/ej2/material.css';
+
+/* Optional: base styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  background: #f7f7f9;
+}
+
+/* Align container */
+.app.app-container {
+  padding: 24px;
